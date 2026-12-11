@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>湖南理工大学 2026 社团名册 · 可打印版</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2315120F'/%3E%3Ctext x='16' y='23' font-size='19' text-anchor='middle' fill='%23F2EEE4' font-family='serif'%3E%E6%B9%96%3C/text%3E%3C/svg%3E">
+<style>
+  @page { size: A4 portrait; margin: 14mm 13mm; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #e9e5db; color: #15120F;
+    font-family: "PingFang SC", "Microsoft YaHei", "Source Han Sans SC", sans-serif; }
+  .page {
+    width: 210mm; min-height: 297mm; margin: 0 auto; padding: 14mm 13mm;
+    background: #F7F3EA; position: relative;
+  }
+  @media screen { .page { margin: 14mm auto; box-shadow: 0 10px 40px rgba(0,0,0,.18); } }
+
+  /* cover */
+  .cover { display: flex; flex-direction: column; height: 269mm; }
+  .band { height: 5mm; background: #C0392B; margin: -14mm -13mm 10mm; }
+  .cover .kicker { font-size: 8pt; letter-spacing: .32em; color: #6C6459; }
+  .cover h1 { font-family: "Songti SC", "STSong", serif; font-size: 44pt; line-height: 1.1; margin: 6mm 0 0; letter-spacing: -.01em; }
+  .cover h1 em { display: block; font-style: normal; color: #C0392B; font-size: 15pt; margin-top: 3mm; }
+  .cover .stats { display: flex; gap: 10mm; margin-top: 12mm; }
+  .cover .stats div b { display: block; font-family: Consolas, monospace; font-size: 22pt; line-height: 1; }
+  .cover .stats div span { display: block; font-size: 7.5pt; letter-spacing: .2em; color: #6C6459; margin-top: 2mm; }
+  .cover .cats { margin-top: 12mm; display: grid; gap: 3.2mm; font-size: 9pt; color: #3d382f; }
+  .cover .cats div { display: flex; align-items: center; gap: 3mm; }
+  .cover .cats i { width: 3mm; height: 3mm; border-radius: 50%; display: block; }
+  .cover .cats b { font-weight: 600; }
+  .cover .cats span { color: #6C6459; font-size: 8pt; letter-spacing: .04em; }
+  .cover-qr { display: flex; align-items: center; gap: 8mm; margin-top: 10mm; }
+  .cover-qr .qr-img { width: 32mm; height: 32mm; background: #fff; padding: 1.5mm; border: .3mm solid #ddd6c6; }
+  .cover-qr .qr-img img { width: 100%; height: 100%; display: block; }
+  .cover-qr .qr-txt { font-size: 9pt; color: #3d382f; line-height: 1.6; }
+  .cover-qr .qr-txt small { font-size: 7.5pt; color: #6C6459; }
+  .cover .lead { margin-top: auto; font-size: 9.5pt; line-height: 2; color: #4b453c; max-width: 120mm; }
+  .cover .foot { margin-top: 8mm; padding-top: 4mm; border-top: .3mm solid rgba(21,18,15,.2); display: flex; justify-content: space-between; font-size: 7.5pt; color: #6C6459; letter-spacing: .12em; }
+
+  /* section */
+  .cat-head { margin: 8mm 0 4mm; padding-bottom: 2.5mm; border-bottom: .35mm solid #15120F; break-after: avoid; page-break-after: avoid; }
+  .cat-head .n { font-family: Consolas, monospace; font-size: 7.5pt; letter-spacing: .2em; color: #C0392B; }
+  .cat-head h2 { font-family: "Songti SC", "STSong", serif; font-size: 16pt; margin: 1mm 0 0; letter-spacing: .02em; }
+  .cat-head p { font-size: 8pt; color: #6C6459; margin: 1mm 0 0; }
+
+  .grid { column-count: 2; column-gap: 9mm; }
+  .club { break-inside: avoid; page-break-inside: avoid; padding: 0 0 5mm; margin: 0 0 5mm; border-bottom: .2mm solid rgba(21,18,15,.14); }
+  .club .top { display: flex; align-items: baseline; gap: 2mm; }
+  .club .idx { font-family: Consolas, monospace; font-size: 7pt; color: #A63A2E; }
+  .club h3 { font-size: 11.5pt; margin: 0; line-height: 1.35; font-weight: 700; letter-spacing: -.01em; }
+  .club .tagline { font-size: 8pt; color: #A63A2E; margin: 1mm 0 1.5mm; }
+  .club .meta { font-size: 6.8pt; color: #6C6459; letter-spacing: .02em; margin-bottom: 1.5mm; }
+  .club .intro { font-size: 7.6pt; line-height: 1.85; color: #3d382f; margin: 0; }
+  .club .acts { font-size: 7pt; color: #6C6459; margin-top: 1.5mm; line-height: 1.7; }
+  .club .acts b { color: #15120F; font-weight: 600; }
+
+  .colophon { margin-top: 6mm; padding-top: 3mm; border-top: .3mm solid rgba(21,18,15,.2); font-size: 7pt; color: #6C6459; line-height: 1.9; display: flex; justify-content: space-between; gap: 6mm; }
+  .printbtn { position: fixed; right: 18px; bottom: 18px; z-index: 9; padding: 12px 18px; border-radius: 999px; background: #D8FF3E; color: #111; border: 0; font-size: 14px; font-weight: 700; cursor: pointer; }
+  @media print {
+    .printbtn { display: none; }
+    html, body { background: #fff; }
+    .page { width: auto; min-height: 0; margin: 0; padding: 0; background: #fff; box-shadow: none; }
+    .cover { height: 269mm; }
+    .band { margin: 0 0 9mm; }
+    .cat-head { break-after: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="page cover" id="cover">
+  <div class="band"></div>
+  <p class="kicker">湖南理工大学 · 学生社团管理中心</p>
+  <h1>三十九扇门<em>2026 学生社团名册</em></h1>
+  <div class="stats">
+    <div><b>39</b><span>社团</span></div>
+    <div><b>6</b><span>类别</span></div>
+    <div><b>7,121</b><span>登记成员</span></div>
+    <div><b>21</b><span>挂靠单位</span></div>
+  </div>
+  <div class="cats" id="coverCats"></div>
+  <div class="cover-qr" id="coverQR" style="display:none">
+    <div class="qr-img" id="coverQRImg"></div>
+    <div class="qr-txt">扫码打开网页版<br><small>每个社团都有一个小互动</small></div>
+  </div>
+  <p class="lead">六个世界，三十九个社团。这份册子按类别排好了每一家的介绍、老师、活动和荣誉；想先玩一玩、测一测，可以打开网页版——每个社团都有一个自己的小互动。</p>
+  <div class="foot"><span>学生社团管理中心 · 制</span><span>HULI CLUBS 2026</span></div>
+</div>
+<div class="page" id="body"></div>
+<button class="printbtn" onclick="window.print()">打印 / 存为 PDF</button>
+<script src="assets/vendor/qrcode.js"></script>
+<script src="assets/js/data.js"></script>
+<script>
+(function () {
+  var d = window.SITE_DATA;
+  var COLORS = { gj: "#2E5BFF", sz: "#B3261E", ty: "#8A9A12", wh: "#A63A2E", xk: "#0E7C7B", zy: "#2F7D4F" };
+  var cc = document.getElementById("coverCats");
+  (d.order || []).forEach(function (k) {
+    var c = d.cats[k];
+    var n2 = d.clubs.filter(function (x) { return x.cat === k; }).length;
+    var row = document.createElement("div");
+    row.innerHTML = '<i style="background:' + (COLORS[k] || "#999") + '"></i><b>' + c.name + '</b><span>' + n2 + " 家 · " + c.desc + "</span>";
+    cc.appendChild(row);
+  });
+  var host = document.getElementById("body");
+  var ORDER = d.order || ["gj", "sz", "ty", "wh", "xk", "zy"];
+  var html = "";
+  var n = 0;
+  ORDER.forEach(function (k) {
+    var c = d.cats[k];
+    var list = d.clubs.filter(function (x) { return x.cat === k; });
+    html += '<div class="cat-head"><div class="n">' + ("0" + (ORDER.indexOf(k) + 1)).slice(-2) + " / " + c.en + "</div><h2>" + c.name + "</h2><p>" + c.desc + " · 共 " + list.length + " 家</p></div>";
+    html += '<div class="grid">';
+    list.forEach(function (x) {
+      n++;
+      var intro = (x.intro[0] || "").replace(/\s+/g, "");
+      if (intro.length > 150) intro = intro.slice(0, 150) + "…";
+      var acts = (x.acts || []).join("、");
+      if (acts.length > 46) acts = acts.slice(0, 46) + "…";
+      var people = x.members ? x.members + " 人" : (x.memberNote === "暂未招新" ? "暂未招新" : "人数待更新");
+      html += '<div class="club"><div class="top"><span class="idx">' + ("0" + n).slice(-2) + '</span><h3>' + x.name + "</h3></div>" +
+        '<div class="tagline">' + x.tagline + "</div>" +
+        '<div class="meta">' + x.catShort + " · " + (x.year || "—") + " · " + people + (x.unit ? " · " + x.unit : "") + (x.advisors.length ? " · 指导 " + x.advisors.map(function (a) { return a.name; }).join("、") : "") + "</div>" +
+        '<p class="intro">' + intro + "</p>" +
+        (acts ? '<div class="acts">活动：' + acts + "</div>" : "") +
+        "</div>";
+    });
+    html += "</div>";
+  });
+  html += '<div class="colophon"><span>资料整理自《湖南理工大学社团汇编材料》与 2026 年学生社团信息统计表；人数、老师以社团管理中心最新公布为准。</span><span>HULI CLUBS · 2026</span></div>';
+  host.innerHTML = html;
+
+  var pu = new URLSearchParams(location.search).get("u");
+  if (pu) {
+    var box = document.getElementById("coverQR");
+    box.style.display = "flex";
+    var q = qrcode(0, "M");
+    q.addData(pu, "Byte");
+    q.make();
+    document.getElementById("coverQRImg").innerHTML = q.createImgTag(8, 0);
+  }
+})();
+</script>
+</body>
+</html>
