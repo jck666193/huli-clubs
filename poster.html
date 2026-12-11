@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2315120F'/%3E%3Ctext x='16' y='23' font-size='19' text-anchor='middle' fill='%23F2EEE4' font-family='serif'%3E%E6%B9%96%3C/text%3E%3C/svg%3E">
+<title>招新海报 · 湖南理工大学 2026 社团名册</title>
+<style>
+  @page { size: A4 portrait; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #2a2a2a; font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; }
+  .sheet {
+    width: 210mm; height: 297mm; margin: 18mm auto; background: #F5F1E8; color: #15120F;
+    position: relative; overflow: hidden; padding: 20mm 18mm 14mm;
+    display: flex; flex-direction: column;
+  }
+  .band { position: absolute; left: 0; top: 0; width: 100%; height: 8mm; background: #C0392B; }
+  .ghost {
+    position: absolute; right: -8mm; top: 84mm; font-family: "Songti SC", "STSong", serif;
+    font-size: 170mm; line-height: 1; color: rgba(192, 57, 43, .06); pointer-events: none; font-weight: 700;
+  }
+  .kicker { font-size: 3.2mm; letter-spacing: .3em; color: #6C6459; margin: 4mm 0 0; }
+  h1 { font-family: "Songti SC", "STSong", "SimSun", serif; font-size: 17mm; line-height: 1.1; margin: 6mm 0 0; letter-spacing: -.01em; font-weight: 700; }
+  h1 em { display: block; font-style: normal; color: #C0392B; font-size: 8.6mm; margin-top: 3.5mm; letter-spacing: 0; }
+  .cats { margin-top: 7mm; display: flex; flex-wrap: wrap; gap: 4mm 6mm; font-size: 3.4mm; color: #4b453c; }
+  .cats span { display: inline-flex; align-items: center; gap: 2mm; }
+  .cats i { width: 2.2mm; height: 2.2mm; border-radius: 50%; display: block; }
+  .quote {
+    margin-top: 9mm; padding-left: 4mm; border-left: 1mm solid #C0392B;
+    font-family: "Songti SC", "STSong", serif; font-size: 4.2mm; line-height: 1.9; color: #3d382f;
+  }
+  .mid { margin-top: auto; display: grid; grid-template-columns: 94mm 1fr; gap: 10mm; align-items: end; padding-bottom: 4mm; }
+  .qr { width: 84mm; height: 84mm; background: #fff; padding: 4mm; border: 0.3mm solid #ddd6c6; }
+  .qr img { width: 100%; height: 100%; display: block; }
+  .big { font-size: 7.4mm; font-weight: 800; line-height: 1.3; margin: 0 0 5mm; }
+  .points { margin: 0; padding: 0; list-style: none; font-size: 3.5mm; line-height: 2; color: #4b453c; }
+  .points li::before { content: "—"; color: #C0392B; margin-right: 2.5mm; }
+  .url { margin-top: 6mm !important; font-size: 2.8mm; color: #8a8378; word-break: break-all; font-family: Consolas, monospace; }
+  .foot { padding-top: 3.5mm; border-top: 0.3mm solid rgba(21,18,15,.2); display: flex; justify-content: space-between; font-size: 3mm; color: #6C6459; letter-spacing: .12em; }
+  .printbtn {
+    position: fixed; right: 18px; bottom: 18px; z-index: 9; padding: 12px 18px; border-radius: 999px;
+    background: #D8FF3E; color: #111; border: 0; font-size: 14px; font-weight: 700; cursor: pointer;
+  }
+  @media print {
+    html, body { background: #fff; }
+    .sheet { margin: 0; box-shadow: none; }
+    .printbtn { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="band"></div>
+  <div class="ghost">39</div>
+  <p class="kicker">湖南理工大学 · 2026 学生社团名册</p>
+  <h1>三十九扇门<em>推开一扇，就是你的四年</em></h1>
+  <div class="cats">
+    <span><i style="background:#2E5BFF"></i>国际交流 2</span>
+    <span><i style="background:#B3261E"></i>思想政治 3</span>
+    <span><i style="background:#D8FF3E"></i>体育活动 8</span>
+    <span><i style="background:#A63A2E"></i>文化活动 10</span>
+    <span><i style="background:#0E7C7B"></i>学术科研 10</span>
+    <span><i style="background:#2F7D4F"></i>志愿公益 6</span>
+  </div>
+  <p class="quote">先玩一下，再决定推不推门。<br>每个社团都有一个自己的小互动。</p>
+  <div class="mid">
+    <div class="qr"><div id="qr"></div></div>
+    <div class="side">
+      <p class="big">微信扫码<br>或长按识别</p>
+      <ul class="points">
+        <li>6 类 · 39 个社团 · 7,121 位同好</li>
+        <li>每家一个专属小互动，先玩再选</li>
+        <li>5 个问题，测出最适合你的三家</li>
+      </ul>
+      <p class="url" id="url"></p>
+    </div>
+  </div>
+  <div class="foot"><span>学生社团管理中心 · 制</span><span>HULI CLUBS 2026</span></div>
+</div>
+<button class="printbtn" onclick="window.print()">打印 / 存为 PDF</button>
+<script src="assets/vendor/qrcode.js"></script>
+<script>
+(function () {
+  var p = new URLSearchParams(location.search);
+  var u = p.get("u") || location.href.split("?")[0].replace(/poster\.html$/, "index.html");
+  var q = qrcode(0, "M");
+  q.addData(u, "Byte");
+  q.make();
+  document.getElementById("qr").innerHTML = q.createImgTag(10, 0);
+  document.getElementById("url").textContent = u.replace(/^https?:\/\//, "");
+})();
+</script>
+</body>
+</html>
