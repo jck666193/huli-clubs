@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>扫码进入 · 湖南理工大学社团名册</title>
+<meta name="description" content="长按识别二维码，在微信里打开湖南理工大学 2026 社团名册。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="扫码进入 · 湖南理工大学社团名册">
+<meta property="og:description" content="长按识别二维码，在微信里打开湖南理工大学 2026 社团名册。">
+<meta name="theme-color" content="#F5F1E8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2315120F'/%3E%3Ctext x='16' y='23' font-size='19' text-anchor='middle' fill='%23F2EEE4' font-family='serif'%3E%E6%B9%96%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/widgets.css">
+</head>
+<body class="page-qr">
+<div class="grain"></div>
+<header class="nav"><a class="brand" href="index.html"><span class="brand-mark">湖</span><span class="brand-text">湖理社团<em>HULI CLUBS 2026</em></span></a><nav class="nav-links"><a href="clubs.html">全部社团</a><a href="quiz.html">匹配测试</a><a href="overview.html">教师视图</a><a href="qr.html" class="is-active">扫码</a></nav><div class="nav-right"><button class="qr-btn" data-qr><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>扫码</button></div></header><main><div class="wrap qr-page"><div class="qr-poster"><span class="brand-mark" style="display:grid">湖</span><h1>扫码，进入社团名册</h1><p class="hint">微信扫一扫，或长按识别二维码</p><div class="qr-big" id="qrBig"></div><div class="qr-url" id="qrURLText">…</div><p class="qr-tip"><b>怎么用：</b>把这一页截图发到班级群、社团群，或者印在招新海报和易拉宝上；同学长按二维码就能直接打开。如果二维码指向的不是你要的地址，可以在链接后面加 <b>?u=你的网址</b>，或在 <b>assets/js/config.js</b> 里改一次。</p><div class="w-row" style="justify-content:center;margin-top:16px"><button class="w-btn" id="qrCopy">复制链接</button><a class="w-btn" href="poster.html">打印招新海报</a><a class="w-btn" href="index.html">回到首页</a></div><div style="margin-top:18px;text-align:left"><label class="qr-url" style="display:block;margin-bottom:6px">部署后把公网地址粘在这里，生成新的二维码：</label><div class="w-row"><input id="qrInput" type="url" placeholder="https://你的用户名.github.io/huli-clubs/" style="flex:1;min-width:0;padding:9px 10px;border:1px solid var(--line-strong);background:var(--card);font:12px var(--mono);color:var(--ink);border-radius:3px"><button class="w-btn solid" id="qrMake">生成</button></div></div></div></div></main>
+<script src="assets/vendor/qrcode.js"></script>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/qrpage.js"></script>
+</body>
+</html>
