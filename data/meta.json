@@ -1,0 +1,704 @@
+[
+ {
+  "slug": "kpop",
+  "name": "K-POP韩流文化交流协会",
+  "short": "K-POP 韩流",
+  "cat": "gj",
+  "year": 2005,
+  "tagline": "把首尔的鼓点，搬进岳阳的晚风",
+  "oneLiner": "随舞、观影、紫菜包饭，一起追舞台",
+  "w": "beat",
+  "wtitle": "跟一段随舞",
+  "tags": [
+   "舞台",
+   "韩流",
+   "手作",
+   "观演"
+  ],
+  "accent": "#D6336C"
+ },
+ {
+  "slug": "ices",
+  "name": "国际文化交流协会",
+  "short": "ICES",
+  "cat": "gj",
+  "year": 2016,
+  "tagline": "四海风物，皆可闲谈",
+  "oneLiner": "和留学生聊世界，也带他们看中国",
+  "w": "globe",
+  "wtitle": "点亮一颗星球",
+  "tags": [
+   "留学生",
+   "跨文化",
+   "分享会",
+   "外语"
+  ],
+  "accent": "#2E5BFF"
+ },
+ {
+  "slug": "law",
+  "name": "法学论坛",
+  "short": "法学论坛",
+  "cat": "sz",
+  "year": 1997,
+  "tagline": "以法为舟，以行践知",
+  "oneLiner": "诉前调解、河小青、公益普法，都能上手",
+  "w": "balance",
+  "wtitle": "称一称这桩事",
+  "tags": [
+   "普法",
+   "调解",
+   "志愿",
+   "思辨"
+  ],
+  "accent": "#8A231C"
+ },
+ {
+  "slug": "cppcc",
+  "name": "学生模拟政协协会",
+  "short": "模拟政协",
+  "cat": "sz",
+  "year": 2021,
+  "tagline": "把青年的声音，写进提案",
+  "oneLiner": "模拟提案大赛，体验全过程人民民主",
+  "w": "seal",
+  "wtitle": "盖一枚提案章",
+  "tags": [
+   "提案",
+   "协商",
+   "时政",
+   "调研"
+  ],
+  "accent": "#B3261E"
+ },
+ {
+  "slug": "qingma",
+  "name": "青年马克思主义研究会",
+  "short": "青马研究会",
+  "cat": "sz",
+  "year": 2025,
+  "tagline": "读原著，也读时代",
+  "oneLiner": "读书会、理论宣讲、论文征集",
+  "w": "seal",
+  "wtitle": "盖一枚研读章",
+  "tags": [
+   "理论",
+   "读书",
+   "宣讲",
+   "论文"
+  ],
+  "accent": "#9C2B22"
+ },
+ {
+  "slug": "chess",
+  "name": "步步为营棋社",
+  "short": "棋社",
+  "cat": "ty",
+  "year": 2005,
+  "tagline": "方寸棋盘，落子无悔",
+  "oneLiner": "象棋、围棋、桌游，零基础也能坐下",
+  "w": "board",
+  "wtitle": "落一子",
+  "tags": [
+   "棋类",
+   "桌游",
+   "对弈",
+   "安静"
+  ],
+  "accent": "#D9B26A"
+ },
+ {
+  "slug": "badminton",
+  "name": "大学生羽毛球协会",
+  "short": "羽毛球协会",
+  "cat": "ty",
+  "year": 2007,
+  "tagline": "一拍一拍，打散今天的疲惫",
+  "oneLiner": "日常练球、院赛，零基础也能上场",
+  "w": "hit",
+  "wtitle": "接住这一拍",
+  "tags": [
+   "球类",
+   "挥拍",
+   "比赛",
+   "出汗"
+  ],
+  "accent": "#C6F05A"
+ },
+ {
+  "slug": "running",
+  "name": "湖理跑团",
+  "short": "湖理跑团",
+  "cat": "ty",
+  "year": 2026,
+  "tagline": "以跑为媒，去看更远的风",
+  "oneLiner": "环湖夜跑、马拉松联赛，一起配速",
+  "w": "run",
+  "wtitle": "跑出一公里",
+  "tags": [
+   "跑步",
+   "马拉松",
+   "夜跑",
+   "户外"
+  ],
+  "accent": "#D8FF3E"
+ },
+ {
+  "slug": "basketball",
+  "name": "篮球协会",
+  "short": "篮球协会",
+  "cat": "ty",
+  "year": 2023,
+  "tagline": "传球、配合、然后绝杀",
+  "oneLiner": "院赛、联赛，热血都在这一球里",
+  "w": "hit",
+  "wtitle": "投进这一球",
+  "tags": [
+   "球类",
+   "比赛",
+   "团队",
+   "热血"
+  ],
+  "accent": "#FF6B2C"
+ },
+ {
+  "slug": "volleyball",
+  "name": "排球协会",
+  "short": "排球协会",
+  "cat": "ty",
+  "year": 2016,
+  "tagline": "球不落地，永不放弃",
+  "oneLiner": "垫球、对抗、院赛，一起把球救回来",
+  "w": "hit",
+  "wtitle": "救起这个球",
+  "tags": [
+   "球类",
+   "团队",
+   "训练",
+   "比赛"
+  ],
+  "accent": "#5AA9FF"
+ },
+ {
+  "slug": "pingpong",
+  "name": "乒乓球协会",
+  "short": "乒乓球协会",
+  "cat": "ty",
+  "year": 2007,
+  "tagline": "国球一板，快过心跳",
+  "oneLiner": "理工杯、约球、教学，一板一板练",
+  "w": "hit",
+  "wtitle": "打一板",
+  "tags": [
+   "球类",
+   "国球",
+   "比赛",
+   "练习"
+  ],
+  "accent": "#FFD166"
+ },
+ {
+  "slug": "football",
+  "name": "足球协会",
+  "short": "足球协会",
+  "cat": "ty",
+  "year": 2024,
+  "tagline": "绿茵场的九十分钟",
+  "oneLiner": "联赛、训练、输送校队，一起跑起来",
+  "w": "hit",
+  "wtitle": "射一脚",
+  "tags": [
+   "球类",
+   "联赛",
+   "团队",
+   "奔跑"
+  ],
+  "accent": "#6BE08A"
+ },
+ {
+  "slug": "fitness",
+  "name": "湖南理工大学体能协会",
+  "short": "体能协会",
+  "cat": "ty",
+  "year": 2026,
+  "tagline": "从盲目练，到科学练",
+  "oneLiner": "力量房实操、测力台测评，练得明白",
+  "w": "run",
+  "wtitle": "测一次爆发力",
+  "tags": [
+   "体能",
+   "力量",
+   "科学训练",
+   "数据"
+  ],
+  "accent": "#FF8A5C"
+ },
+ {
+  "slug": "calligraphy",
+  "name": "书法协会",
+  "short": "书法协会",
+  "cat": "wh",
+  "year": 1993,
+  "tagline": "一撇一捺，都是心跳的停顿",
+  "oneLiner": "临帖打卡、漆扇、写福送春联",
+  "w": "ink",
+  "wtitle": "写一个字",
+  "accent": "#A63A2E",
+  "tags": [
+   "书法",
+   "传统",
+   "手作",
+   "静心"
+  ]
+ },
+ {
+  "slug": "acg",
+  "name": "亚瑟动画漫画创作交流协会",
+  "short": "亚瑟 ACG",
+  "cat": "wh",
+  "year": 2012,
+  "tagline": "把喜欢，画成自己的宇宙",
+  "oneLiner": "绘画、舞台、配音、二次创作",
+  "w": "pixel",
+  "wtitle": "捏一个头像",
+  "accent": "#7B4DFF",
+  "tags": [
+   "ACG",
+   "绘画",
+   "舞台",
+   "二次创作"
+  ]
+ },
+ {
+  "slug": "language",
+  "name": "大学生语言艺术团",
+  "short": "语言艺术团",
+  "cat": "wh",
+  "year": 1995,
+  "tagline": "声音是有形状的",
+  "oneLiner": "主持、朗诵、普通话培训",
+  "w": "spotlight",
+  "wtitle": "站上这束光",
+  "tags": [
+   "主持",
+   "朗诵",
+   "表达",
+   "舞台"
+  ],
+  "accent": "#B5651D"
+ },
+ {
+  "slug": "comedy",
+  "name": "南湖笑工场曲艺社",
+  "short": "南湖笑工场",
+  "cat": "wh",
+  "year": 2012,
+  "tagline": "一笑解千愁，台上见真章",
+  "oneLiner": "相声、小品、脱口秀，笑声不断",
+  "w": "punchline",
+  "wtitle": "抖一个包袱",
+  "tags": [
+   "相声",
+   "小品",
+   "喜剧",
+   "舞台"
+  ],
+  "accent": "#D9691E"
+ },
+ {
+  "slug": "drama",
+  "name": "莎士比亚戏剧社",
+  "short": "莎剧社",
+  "cat": "wh",
+  "year": 2009,
+  "tagline": "生存还是毁灭，今晚见分晓",
+  "oneLiner": "剧本共读、排演、舞台汇演",
+  "w": "spotlight",
+  "wtitle": "拉开这一幕",
+  "tags": [
+   "戏剧",
+   "文学",
+   "表演",
+   "舞台"
+  ],
+  "accent": "#8E3B46"
+ },
+ {
+  "slug": "design",
+  "name": "湖理设计协会",
+  "short": "设计协会",
+  "cat": "wh",
+  "year": 2018,
+  "tagline": "把想法，排版成看得见的样子",
+  "oneLiner": "PS / AI / C4D 交流、看展、参赛",
+  "w": "poster",
+  "wtitle": "排出你的海报",
+  "tags": [
+   "设计",
+   "软件",
+   "看展",
+   "创作"
+  ],
+  "accent": "#E8542F"
+ },
+ {
+  "slug": "music",
+  "name": "大学生音乐协会",
+  "short": "音乐协会",
+  "cat": "wh",
+  "year": 1990,
+  "tagline": "校园的 BGM 由我们接管",
+  "oneLiner": "路演、快闪、专场、歌会",
+  "w": "strings",
+  "wtitle": "弹一个和弦",
+  "accent": "#E0447A",
+  "tags": [
+   "音乐",
+   "乐队",
+   "演出",
+   "唱歌"
+  ]
+ },
+ {
+  "slug": "photo",
+  "name": "摄影协会",
+  "short": "摄影协会",
+  "cat": "wh",
+  "year": 2012,
+  "tagline": "以镜头收藏岁月",
+  "oneLiner": "银杏、山茶花采风，零基础也行",
+  "w": "shutter",
+  "wtitle": "按下快门",
+  "accent": "#2B2B2B",
+  "tags": [
+   "摄影",
+   "采风",
+   "视觉",
+   "记录"
+  ]
+ },
+ {
+  "slug": "debate",
+  "name": "湖理辩论协会",
+  "short": "辩论协会",
+  "cat": "wh",
+  "year": 2024,
+  "tagline": "先别急着同意我",
+  "oneLiner": "逐言杯、即兴辩论、答疑讲座",
+  "w": "balance",
+  "wtitle": "选一边站",
+  "accent": "#1B4DFF",
+  "tags": [
+   "辩论",
+   "表达",
+   "逻辑",
+   "思辨"
+  ]
+ },
+ {
+  "slug": "guitar",
+  "name": "青岳吉他社",
+  "short": "青岳吉他社",
+  "cat": "wh",
+  "year": 2026,
+  "tagline": "湖边白帆下，拨响第一个和弦",
+  "oneLiner": "每周路演、吉他课，零基础也收",
+  "w": "strings",
+  "wtitle": "拨一弦",
+  "accent": "#C2703D",
+  "tags": [
+   "吉他",
+   "器乐",
+   "路演",
+   "乐队"
+  ]
+ },
+ {
+  "slug": "management",
+  "name": "大学生管理学会",
+  "short": "管理学会",
+  "cat": "xk",
+  "year": 2004,
+  "tagline": "To be a leader，先学会做决定",
+  "oneLiner": "管理知识竞赛、三创、跨境电商赛",
+  "w": "shop",
+  "wtitle": "定一个价",
+  "tags": [
+   "管理",
+   "竞赛",
+   "创业",
+   "组织"
+  ],
+  "accent": "#1F5FBF"
+ },
+ {
+  "slug": "computer",
+  "name": "计算机协会",
+  "short": "计算机协会",
+  "cat": "xk",
+  "year": 1997,
+  "tagline": "从开机那一刻，就有人陪你折腾",
+  "oneLiner": "计算机扫盲、维护、技术分享",
+  "w": "terminal",
+  "wtitle": "敲一行命令",
+  "tags": [
+   "技术",
+   "电脑",
+   "科普",
+   "软件"
+  ],
+  "accent": "#0E7C7B"
+ },
+ {
+  "slug": "marketing",
+  "name": "市场营销协会",
+  "short": "市场营销协会",
+  "cat": "xk",
+  "year": 2003,
+  "tagline": "市场不说谎，数据会",
+  "oneLiner": "市场调查大赛、商业精英挑战赛",
+  "w": "shop",
+  "wtitle": "调一次价格",
+  "tags": [
+   "营销",
+   "商科",
+   "竞赛",
+   "数据"
+  ],
+  "accent": "#C24C2E"
+ },
+ {
+  "slug": "english",
+  "name": "大学生英语协会",
+  "short": "英语协会",
+  "cat": "xk",
+  "year": 1993,
+  "tagline": "每周五，把世界调成英文",
+  "oneLiner": "英语角、一站到底、十四天打卡",
+  "w": "word",
+  "wtitle": "翻一张单词卡",
+  "accent": "#1F5FBF",
+  "tags": [
+   "英语",
+   "口语",
+   "打卡",
+   "交流"
+  ]
+ },
+ {
+  "slug": "literature",
+  "name": "长风文学社",
+  "short": "长风文学社",
+  "cat": "xk",
+  "year": 1991,
+  "tagline": "写给湖理的三行情书",
+  "oneLiner": "读书会、征文、香草美人奖",
+  "w": "poem",
+  "wtitle": "拼一首三行诗",
+  "accent": "#6B4E2E",
+  "tags": [
+   "文学",
+   "写作",
+   "读书",
+   "诗歌"
+  ]
+ },
+ {
+  "slug": "startup",
+  "name": "大学生创新创业协会",
+  "short": "创新创业协会",
+  "cat": "xk",
+  "year": 2002,
+  "tagline": "把点子，跑成一场路演",
+  "oneLiner": "专题讲座、路演、创业实训",
+  "w": "shop",
+  "wtitle": "生成你的路演",
+  "tags": [
+   "创业",
+   "就业",
+   "路演",
+   "实训"
+  ],
+  "accent": "#D9822B"
+ },
+ {
+  "slug": "structure",
+  "name": "大学生结构创新协会",
+  "short": "结构创新协会",
+  "cat": "xk",
+  "year": 2024,
+  "tagline": "纸塔能有多高？试试",
+  "oneLiner": "纸塔大赛、结构设计大赛、模型工坊",
+  "w": "tower",
+  "wtitle": "搭一座纸塔",
+  "tags": [
+   "工程",
+   "模型",
+   "竞赛",
+   "动手"
+  ],
+  "accent": "#A65B1E"
+ },
+ {
+  "slug": "math",
+  "name": "数学协会",
+  "short": "数学协会",
+  "cat": "xk",
+  "year": 2024,
+  "tagline": "学不会的时候，有人陪你算",
+  "oneLiner": "朋辈辅导、竞赛集训、考研交流",
+  "w": "math",
+  "wtitle": "画一条曲线",
+  "tags": [
+   "数学",
+   "答疑",
+   "考研",
+   "竞赛"
+  ],
+  "accent": "#1B4C7E"
+ },
+ {
+  "slug": "ai",
+  "name": "AI智联协会",
+  "short": "AI 智联",
+  "cat": "xk",
+  "year": 2025,
+  "tagline": "把模型，调成懂你的样子",
+  "oneLiner": "AI 科普、实操实训、项目落地",
+  "w": "neural",
+  "wtitle": "点亮一个神经元",
+  "tags": [
+   "AI",
+   "技术",
+   "项目",
+   "科普"
+  ],
+  "accent": "#5B4BD6"
+ },
+ {
+  "slug": "cosmetics",
+  "name": "化妆品社团",
+  "short": "化妆品社团",
+  "cat": "xk",
+  "year": 2025,
+  "tagline": "配方表上，也有浪漫",
+  "oneLiner": "配方实训、美妆教学、企业走访",
+  "w": "mixer",
+  "wtitle": "调一支配方",
+  "tags": [
+   "美妆",
+   "配方",
+   "实验",
+   "企业"
+  ],
+  "accent": "#C9506F"
+ },
+ {
+  "slug": "psych",
+  "name": "大学生心理健康协会",
+  "short": "心理健康协会",
+  "cat": "zy",
+  "year": 2003,
+  "tagline": "先照顾好自己，再照顾世界",
+  "oneLiner": "心理沙龙、团体辅导、科普",
+  "w": "breath",
+  "wtitle": "呼吸一次",
+  "tags": [
+   "心理",
+   "疗愈",
+   "沙龙",
+   "公益"
+  ],
+  "accent": "#4F8A5B"
+ },
+ {
+  "slug": "environment",
+  "name": "大学生环境保护协会",
+  "short": "环保协会",
+  "cat": "zy",
+  "year": 2010,
+  "tagline": "拾叶成诗，种一颗会发芽的观察",
+  "oneLiner": "叶拓、种子旅人、自然美育",
+  "w": "leaf",
+  "wtitle": "拓一片叶子",
+  "tags": [
+   "环保",
+   "自然",
+   "手作",
+   "观察"
+  ],
+  "accent": "#3C8C5A"
+ },
+ {
+  "slug": "teaching",
+  "name": "师范技能交流协会",
+  "short": "师范技能协会",
+  "cat": "zy",
+  "year": 2002,
+  "tagline": "站上讲台前，先练一万次板书",
+  "oneLiner": "模拟课堂、粉笔字、教案评比",
+  "w": "chalk",
+  "wtitle": "写一行板书",
+  "tags": [
+   "师范",
+   "教学",
+   "板书",
+   "比赛"
+  ],
+  "accent": "#1F5FBF"
+ },
+ {
+  "slug": "repair",
+  "name": "电脑爱心医院",
+  "short": "电脑爱心医院",
+  "cat": "zy",
+  "year": 2006,
+  "tagline": "你的电脑，我们免费修",
+  "oneLiner": "义诊摊位、科普课堂、义务维修",
+  "w": "terminal",
+  "wtitle": "做一次诊断",
+  "tags": [
+   "维修",
+   "志愿",
+   "电脑",
+   "公益"
+  ],
+  "accent": "#0E7C7B"
+ },
+ {
+  "slug": "wetland",
+  "name": "洞庭湖湿地保护志愿者协会",
+  "short": "湿地保护协会",
+  "cat": "zy",
+  "year": 2006,
+  "tagline": "守一湖清水，等一群候鸟",
+  "oneLiner": "观鸟、巡湖、湿地宣教",
+  "w": "birds",
+  "wtitle": "等一群候鸟",
+  "tags": [
+   "湿地",
+   "观鸟",
+   "生态",
+   "志愿"
+  ],
+  "accent": "#2F7D4F"
+ },
+ {
+  "slug": "love",
+  "name": "爱心社",
+  "short": "爱心社",
+  "cat": "zy",
+  "year": 1993,
+  "tagline": "为人间送去一份温暖",
+  "oneLiner": "敬老、手语课堂、义务维修、募捐",
+  "w": "heart",
+  "wtitle": "点亮一颗心",
+  "tags": [
+   "公益",
+   "敬老",
+   "手语",
+   "募捐"
+  ],
+  "accent": "#C0392B"
+ }
+]
